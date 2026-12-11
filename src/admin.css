@@ -1,0 +1,58 @@
+.adm{min-height:100vh;background:#f4f5f7;color:#1b1f27;font:15px system-ui,sans-serif}
+.adm section,.adm details{background:#fff;border:1px solid #ddd;border-radius:10px;padding:14px;margin:10px 0}
+.adm label{display:block;margin:8px 0}.adm label.card{border-left:3px solid #ddd;padding-left:10px}
+.adm textarea,.adm input:not([type=checkbox]){display:block;width:100%;box-sizing:border-box;padding:8px;margin:4px 0;border:1px solid #ccc;border-radius:6px;font:inherit;background:#fff;color:inherit}
+.adm button{padding:7px 12px;margin:4px 4px 4px 0;border:1px solid #ccc;border-radius:6px;background:#fff;color:inherit;cursor:pointer}
+.adm button.primary{background:#1d4ed8;border-color:#1d4ed8;color:#fff}.adm button.danger{color:#b91c1c}
+.adm .avatar{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:50%;object-fit:cover;background:#dbe4ff;vertical-align:middle}
+.adm nav{flex:1 0 220px;max-width:100%;box-sizing:border-box;background:#14213d;color:#fff;padding:20px;display:flex;flex-direction:column;gap:8px}
+.adm.shell>nav button{text-align:left;background:none;border-color:transparent;color:#fff;min-height:44px}
+.adm.shell>nav button.active{background:#ff9f1c;color:#14213d;font-weight:700}
+.adm main{flex:999 1 600px;min-width:0;max-width:none;margin:0;padding:20px 32px}
+.adm header{display:flex;align-items:center;gap:12px}.adm header h1{flex:1;font-size:28px}
+.adm button{min-height:40px;transition:transform .15s}.adm button:hover{transform:translateY(-2px)}
+.adm button.profile{padding:0;border:0;border-radius:50%;background:none}
+.adm .avatar{width:48px;height:48px;background:#ff9f1c}
+.adm .menu{display:flex;justify-content:flex-end;gap:8px}
+.adm .stats{display:flex;flex-wrap:wrap;gap:14px}.adm .stats div{flex:1 1 140px;background:#fff;border:1px solid #e2e7f0;border-radius:14px;padding:18px}
+.adm .stats strong{display:block;font-size:32px}
+.adm summary{cursor:pointer;font-weight:600}
+.adm .badge{float:right;padding:2px 12px;border-radius:20px;background:#e2e7f0;font-size:13px}.adm .badge.on{background:#ffe3b8}
+.adm .bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px}.adm .bar h3,.adm .bar .title{flex:1;text-align:left}.adm .bar .title{border:0;font-weight:700}
+.adm .cols{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start}.adm .grow{flex:3 1 360px;min-width:0}.adm .list{flex:1 1 240px;min-width:0}
+.adm .block{display:block;width:100%;box-sizing:border-box;text-align:left;background:#fff;border:1px solid #e2e7f0;border-radius:14px;padding:10px;margin:8px 0}
+.adm .block.on{border:2px solid #ff9f1c}
+.adm .add{width:100%;border:2px dashed #9aa8c7;min-height:52px}
+.adm button.orange{background:#ff9f1c;border-color:#ff9f1c;color:#14213d;font-weight:700}
+.adm button:disabled{opacity:.4;cursor:default}
+.adm .chip{display:inline-block;padding:8px 14px;margin:4px 4px 4px 0;border:1px solid #d5dbe8;border-radius:20px;background:#fff;color:#14213d;text-decoration:none}.adm .chip.on{background:#ffe3b8}
+.adm .preview{flex:2 1 260px;min-width:0;position:sticky;top:12px;max-height:90vh;overflow:auto}
+.adm .preview>div{margin:auto;background:#14213d;color:#fff;border-radius:14px;padding:16px;box-sizing:border-box}
+.adm .preview article{background:#fff;color:#14213d;border-radius:10px;padding:4px 12px;margin:10px 0}
+.adm .person{display:flex;flex-direction:column;align-items:center;gap:8px}.adm .person .avatar{width:96px;height:96px;font-size:32px}
+
+.adm.shell{display:flex;flex-wrap:wrap;background:#f5f7fb;color:#14213d}
+.adm.login{display:flex;flex-wrap:wrap;background:#fff;color:#101828;font-family:Inter,system-ui,sans-serif}
+.adm.login aside{flex:1 1 520px;box-sizing:border-box;padding:64px;color:#fff;background-color:#0b1426;background-image:linear-gradient(#ffffff0d 1px,transparent 1px),linear-gradient(90deg,#ffffff0d 1px,transparent 1px);background-size:48px 48px;display:flex;flex-direction:column;justify-content:space-between;gap:40px}
+.adm.login .portal-tag{font-size:13px;letter-spacing:3px;color:#a9b4cc}
+.adm.login .line{display:block;width:56px;height:3px;background:#ff9f1c;margin-bottom:28px}
+.adm.login aside p{margin:0 0 12px;font-size:22px;color:#a9b4cc}
+.adm.login aside h1{margin:0;font-size:46px;line-height:1.2;max-width:520px;color:#fff}
+.adm.login .foot{display:flex;flex-wrap:wrap;gap:32px;border-top:1px solid #ffffff26;padding-top:24px;font-size:14px;color:#c9d1e3}
+.adm.login .side{flex:1 1 440px;display:grid;place-items:center;padding:48px;box-sizing:border-box}
+.adm.login .box{width:100%;max-width:380px;text-align:center}
+.adm.login .box header{display:block;background:none;border:0;padding:0}
+.adm.login form,.adm.login label{text-align:left}
+.adm.login form button{display:block}
+.adm.login form button[type=button]{border:0;padding:0;color:#1f4fd1}
+.adm.login form .primary{width:100%;min-height:48px;margin-top:12px;background:#0b1426;border-color:#0b1426;color:#fff;font-weight:700}
+.adm.login .note{border-top:1px solid #e4e7ec;padding-top:16px;font-size:13px;color:#475467}
+.adm.login .back{border:0;color:#1f4fd1}
+.adm.login label{margin:14px 0 0}.adm.login form button[type=button]{margin:0 0 4px;background:none}.adm.login .back{background:none}
+.adm button.navy{background:#0b1426;border-color:#0b1426;color:#fff;font-weight:700}
+.adm .ad-row{display:flex;flex-wrap:wrap;align-items:center;gap:14px;padding:10px 0}.adm .ad-row>div{flex:1}
+.adm .ad-row .avatar{width:48px;height:48px;font-size:18px}
+.adm .ad-panel{flex:2 1 300px;border-top:3px solid #ff9f1c}
+.adm .ad-notice{padding:12px 16px;border-radius:8px;background:#dcf5e5}
+.adm meter{width:100%}.adm p.danger{color:#b42318}
+.adm section{background:#fff}.adm .ad-panel form{gap:4px}.adm .ad-panel label{margin:2px 0}.adm .ad-panel .ad-row{padding:0}.adm .ad-panel .avatar{flex:none}

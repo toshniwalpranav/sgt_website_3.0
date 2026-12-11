@@ -1,0 +1,2 @@
+// Only a salted hash is stored here, never the password itself.
+export const ADMIN_HASH = '28f7ada85fd8bdf34d86256961498dc5:ea6e932a66a50bb9783035af69982e04c61dcf900d05508057fb6a8f841debd01b076e282da1758be8aedb1518ce415a92c5dfb80daa4e3c56b2770c5aa21daf'
